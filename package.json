@@ -1,0 +1,21 @@
+{
+  "name": "javascript-data-structures-library",
+  "version": "1.0.0",
+  "description": "A reusable JavaScript library implementing Stack, Queue, and Singly Linked List.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "demo": "node examples/usage.js"
+  },
+  "keywords": [
+    "javascript",
+    "data-structures",
+    "stack",
+    "queue",
+    "linked-list"
+  ],
+  "license": "MIT"
+}

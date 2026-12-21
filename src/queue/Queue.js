@@ -30,7 +30,9 @@ export class Queue {
   size() {
     return this.items.length;
   }
-
+toArray() {
+    return [...this.items];
+}
   clear() {
     this.items = [];
   }

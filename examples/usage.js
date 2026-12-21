@@ -23,7 +23,8 @@ queue.enqueue("C");
 console.log("Front:", queue.front());       // A
 console.log("Rear:", queue.rear());         // C
 console.log("Removed:", queue.dequeue());   // A
-console.log("Size:", queue.size());         // 2
+console.log("Size:", queue.size());  
+console.log("Queue elements:", queue.toArray());       // 2
 queue.clear();
 console.log("Empty after clear?", queue.isEmpty()); // true
 

@@ -11,8 +11,13 @@ export class Stack {
     return this.size();
   }
 
-  pop() {
+ pop() {
+    if (this.isEmpty()) {
+        throw new Error("Cannot pop from an empty stack.");
+    
+
     return this.items.pop();
+}
   }
 
   peek() {

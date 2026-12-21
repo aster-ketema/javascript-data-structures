@@ -14,7 +14,11 @@ stack.clear();
 console.log("Stack elements:", stack.toArray());
 
 console.log("After clear:", stack.size()); // 0
-
+try {
+    stack.pop();
+} catch (error) {
+    console.log(error.message);
+}
 console.log("\n=== QUEUE (FIFO) ===");
 const queue = new Queue();
 queue.enqueue("A");

@@ -56,7 +56,7 @@ stack.isEmpty(); // false
 stack.clear();
 ```
 
-Methods: `push(value)` adds and returns the new size; `pop()` removes/returns the top value; `peek()` reads the top value; `isEmpty()` checks emptiness; `size()` returns count; `clear()` empties the stack. `pop()` and `peek()` return `undefined` when empty.toArray() – Returns a copy of all Stack elements as an array.
+Methods: `push(value)` adds and returns the new size; `pop()` removes/returns the top value; `peek()` reads the top value; `isEmpty()` checks emptiness; `size()` returns count; `clear()` empties the stack. - `pop()` – Removes and returns the top element. Throws an error if the stack is empty.
 
 ## Queue
 
@@ -71,7 +71,7 @@ queue.size(); // 1
 queue.clear();
 ```
 
-Methods: `enqueue(value)` adds and returns the new size; `dequeue()` removes/returns the first value; `front()` reads the first value; `rear()` reads the last value; `isEmpty()` checks emptiness; `size()` returns count; `clear()` empties the queue. `dequeue()`, `front()`, and `rear()` return `undefined` when unavailable.- `toArray()` – Returns a copy of all queue elements as an array.
+Methods: `enqueue(value)` adds and returns the new size; `dequeue()` removes/returns the first value; `front()` reads the first value; `rear()` reads the last value; `isEmpty()` checks emptiness; `size()` returns count; `clear()` empties the queue. `dequeue()`, `front()`, and `rear()` return `undefined` when unavailable.- `toArray()` – Returns a copy of all queue elements as an array.- `dequeue()` – Removes and returns the front element. Throws an error if the queue is empty.
 
 ## Linked List
 

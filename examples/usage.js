@@ -31,7 +31,14 @@ console.log("Size:", queue.size());
 console.log("Queue elements:", queue.toArray());       // 2
 queue.clear();
 console.log("Empty after clear?", queue.isEmpty()); // true
+console.log("\nTesting Queue error handling:");
 
+try {
+    const emptyQueue = new Queue();
+    emptyQueue.dequeue();
+} catch (error) {
+    console.log("Queue Error:", error.message);
+}
 console.log("\n=== LINKED LIST ===");
 const list = new LinkedList();
 list.append(10);

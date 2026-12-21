@@ -12,9 +12,12 @@ export class Queue {
   }
 
   dequeue() {
-    return this.items.shift();
-  }
+    if (this.isEmpty()) {
+        throw new Error("Cannot dequeue from an empty queue.");
+    }
 
+    return this.items.shift();
+}
   front() {
     return this.items[0];
   }
